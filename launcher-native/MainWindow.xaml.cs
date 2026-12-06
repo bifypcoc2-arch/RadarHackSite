@@ -80,7 +80,7 @@ public partial class MainWindow : Window
         finally
         {
             ConnectButton.IsEnabled = true;
-            ConnectButton.Content = "CONNECT TO RADAR";
+            ConnectButton.Content = "Connect to radar";
         }
     }
 
