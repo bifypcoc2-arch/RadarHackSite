@@ -11,3 +11,6 @@ launcher-native/bin/
 launcher-native/obj/
 *.log
 .DS_Store
+*.py
+launcher-native/bin/
+launcher-native/obj/
